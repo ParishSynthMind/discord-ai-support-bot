@@ -65,8 +65,8 @@ class Gateway:
             try:
                 await ws.send(json.dumps({"op": 2, "d": {
                     "token": self._token, "intents": self.intents,
-                    "properties": {"os": "linux", "browser": "discord-claude-support-bot",
-                                   "device": "discord-claude-support-bot"}}}))
+                    "properties": {"os": "linux", "browser": "discord-ai-support-bot",
+                                   "device": "discord-ai-support-bot"}}}))
                 while not self.stopped:
                     try:
                         raw = await ws.recv()

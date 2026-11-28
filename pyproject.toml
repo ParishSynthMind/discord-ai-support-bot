@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "discord-claude-support-bot"
+name = "discord-ai-support-bot"
 version = "0.1.0"
 description = "A Discord support and moderation bot on the HTTP Interactions model: Ed25519-verified slash commands, Claude answers from a knowledge base with sources, a thread per case, handover to a human, flag-and-report moderation, rate limits and a daily spend cap."
 requires-python = ">=3.10"

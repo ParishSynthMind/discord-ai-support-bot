@@ -27,7 +27,7 @@ class DiscordAPI:
     def __init__(self, token: Optional[str], base: str = "https://discord.com/api/v10",
                  transport: Optional[httpx.AsyncBaseTransport] = None, max_retries: int = 3,
                  max_wait_s: float = 30.0, sleep=asyncio.sleep):
-        headers = {"User-Agent": f"DiscordBot (https://github.com/ParishSynthMind/discord-claude-support-bot, {__version__})"}
+        headers = {"User-Agent": f"DiscordBot (https://github.com/ParishSynthMind/discord-ai-support-bot, {__version__})"}
         self._token = token
         self.client = httpx.AsyncClient(base_url=base, headers=headers, transport=transport, timeout=15)
         self.max_retries, self.max_wait_s, self.sleep = max_retries, max_wait_s, sleep
